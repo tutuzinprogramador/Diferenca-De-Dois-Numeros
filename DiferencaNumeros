@@ -1,0 +1,17 @@
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            string numero1; //Cria uma váriavel do tipo string | Create a string variable
+            string numero2; //Cria uma váriavel do tipo string | Create a string variable
+            
+            Console.WriteLine("Digite o primeiro número"); //Digita no console "Digite o primeiro número" | Type in the console "Digite o primeiro número"
+            numero1 = Console.ReadLine(); //Armazena o input do usuário na váriavel "numero1" | Stores the user input in the variable "numero1"
+
+            Console.WriteLine("Digite o segundo número"); //Digita no console "Digite o segundo número" | Type in the console "Digite o segundo número"
+            numero2 = Console.ReadLine(); //Armazena o input do usuário na váriavel "numero2" | Stores the user input in the variable "numero2"
+
+            Console.WriteLine($"A diferença entre os dois números é {float.Parse(numero1) - float.Parse(numero2)}"); //Digita no console "A diferença entre os dois números é {faz a conta para obter a diferença}" | Type in the console "A difrença entre os dois números é {do the math to get the difference}"
+
+        }
+    }
